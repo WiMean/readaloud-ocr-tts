@@ -1,0 +1,10 @@
+*.apk
+*.aab
+*.onnx
+*.ptl
+*.jks
+*.keystore
+local.properties
+build/
+.gradle/
+node_modules/
